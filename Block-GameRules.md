@@ -1,3 +1,5 @@
+#### canAnvilCostTooMuch currently doesn't support Paper due to the need to use Packets, which I would like to try and avoid as much as possible!
+
 | GameRule                   | Fabric | Paper | Forge | Nukkit | Description |
 |----------------------------|--------|-------|-------|--------|-------------|
 | doesBedGrief               | X      | X     |       |        | Do beds blow up in the nether            |
