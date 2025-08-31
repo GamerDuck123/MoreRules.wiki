@@ -1,4 +1,4 @@
-| GameRule                   | Fabric | Paper | NeoForge | | Description |
+| GameRule                   | Fabric | Paper | NeoForge | Description |
 |----------------------------|--------|-------|----------|-------------|
 | doesEnderManGrief          | X      | X     | X        | Can Endermen pickup blocks and place blocks |
 | doCropTrample              | X      | X     | X        | Do entities (Players Included) trample crops when jumped on |
